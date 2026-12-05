@@ -1,0 +1,14 @@
+{
+  "id": "yomihub-plugin-booru",
+  "name": "YomiHub Plugin Booru",
+  "version": "0.6.8",
+  "minAppVersion": "0.6.8",
+  "dataFiles": [
+    {
+      "path": "data/booru_sites.json",
+      "size": 772,
+      "sha256": "0faf5bf9b4619ee68e37ccc0a05ddce13d3c7b7ef14ab620c9c2042cf2746ffb"
+    }
+  ],
+  "changelog": "Initial Method A split for Booru client, viewer, settings, and Hive backup integration."
+}

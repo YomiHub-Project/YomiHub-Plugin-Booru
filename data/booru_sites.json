@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "navigationRoute": "/booru",
+  "hiveBox": "yomihub_booru",
+  "defaultNsfwHidden": true,
+  "presets": [
+    {
+      "id": "safebooru",
+      "name": "Safebooru",
+      "type": "gelbooru",
+      "nsfw": false
+    },
+    {
+      "id": "danbooru",
+      "name": "Danbooru",
+      "type": "danbooru",
+      "nsfw": true
+    },
+    {
+      "id": "gelbooru",
+      "name": "Gelbooru",
+      "type": "gelbooru",
+      "nsfw": true
+    },
+    {
+      "id": "yandere",
+      "name": "Yande.re",
+      "type": "moebooru",
+      "nsfw": true
+    },
+    {
+      "id": "konachan",
+      "name": "Konachan",
+      "type": "moebooru",
+      "nsfw": true
+    },
+    {
+      "id": "e621",
+      "name": "e621",
+      "type": "e621",
+      "nsfw": true
+    }
+  ]
+}
