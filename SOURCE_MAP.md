@@ -1,15 +1,15 @@
-# SOURCE_MAP - YomiHub-Plugin-Booru (0.6.9)
+# SOURCE_MAP - YomiHub-Plugin-Booru (0.7.0)
 
 - **Plugin ID:** `yomihub-plugin-booru`
 - **Package Dart:** `yomihub_plugin_booru`
 - **Tên hiển thị (VI):** Booru App
 - **Hiển thị trên Android TV (`tvPluginIds`):** Không (ẩn trên TV)
-- **Phiên bản đồng bộ:** `0.6.9` (`minAppVersion`: `0.6.9`)
-- **Thời gian sinh (local):** `2026-12-08 22:04:37 +07:00`
-- **Thời gian sinh (UTC):** `2026-12-08T15:04:37Z`
+- **Phiên bản đồng bộ:** `0.7.0` (`minAppVersion`: `0.7.0`)
+- **Thời gian sinh (local):** `2026-12-11 08:50:09 +07:00`
+- **Thời gian sinh (UTC):** `2026-12-11T01:50:09Z`
 - **Tổng số tệp nguồn:** `7`
 - **Tổng dung lượng:** `80578` bytes
-- **Ghi chú dữ liệu `manifest_patch_069.json`:** Tính từ bản dữ liệu hiện có tại D:\A.I Project\A.I Project - YomiHub Project\YomiHub-Project\audit\audit-0.6.8\antigravity\plugins\YomiHub-Plugin-Booru\data/booru_sites.json (cần tính lại nếu sửa data/ cho 0.6.9).
+- **Ghi chú dữ liệu `manifest_patch_070.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
 - **Bảo toàn repo đích:** Giữ nguyên `LICENSE` (GPL-3.0) và thư mục `A.I Brain - Second Brain/` khi chép `source/` và `SOURCE_MAP.md` vào repo đích.
 
 | # | Nguồn (`overlay/...`) | Đích (`source/...`) | Kích thước (bytes) | SHA-256 |
