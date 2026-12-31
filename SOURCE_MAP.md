@@ -1,15 +1,15 @@
-# SOURCE_MAP - YomiHub-Plugin-Booru (0.7.5)
+# SOURCE_MAP - YomiHub-Plugin-Booru (0.7.6)
 
 - **Plugin ID:** `yomihub-plugin-booru`
 - **Package Dart:** `yomihub_plugin_booru`
 - **Tên hiển thị (VI):** Booru App
 - **Hiển thị trên Android TV (`tvPluginIds`):** Không (ẩn trên TV)
-- **Phiên bản đồng bộ:** `0.7.5` (`minAppVersion`: `0.7.5`)
-- **Thời gian sinh (local):** `2026-12-28 20:51:53 +07:00`
-- **Thời gian sinh (UTC):** `2026-12-28T13:51:53Z`
+- **Phiên bản đồng bộ:** `0.7.6` (`minAppVersion`: `0.7.6`)
+- **Thời gian sinh (local):** `2026-12-31 21:32:08 +07:00`
+- **Thời gian sinh (UTC):** `2026-12-31T14:32:08Z`
 - **Tổng số tệp nguồn:** `7`
 - **Tổng dung lượng:** `83536` bytes
-- **Ghi chú dữ liệu `manifest_patch_075.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
+- **Ghi chú dữ liệu `manifest_patch_076.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
 - **Bảo toàn repo đích:** Giữ nguyên `LICENSE` (GPL-3.0) và thư mục `A.I Brain - Second Brain/` khi chép `source/` và `SOURCE_MAP.md` vào repo đích.
 
 | # | Nguồn (`overlay/...`) | Đích (`source/...`) | Kích thước (bytes) | SHA-256 |
